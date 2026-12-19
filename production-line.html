@@ -74,6 +74,62 @@
 											</div>
 										</div>
 
+										<section id="production-line-demo" class="production-demo" aria-label="Animated Pencil Production Line demonstration">
+											<div class="demo-heading">
+												<div>
+													<h4>Process Demonstration</h4>
+													<p>Follow one pencil through the simulated production and quality-control cycle.</p>
+												</div>
+												<div class="demo-controls">
+													<button type="button" data-demo-start>Pause</button>
+													<button type="button" data-demo-reset>Reset</button>
+												</div>
+											</div>
+
+											<div class="demo-status">
+												<div><span>Machine</span><strong data-demo-state>RUNNING</strong></div>
+												<div><span>Produced</span><strong data-demo-produced>0</strong></div>
+												<div><span>Good</span><strong data-demo-good>0</strong></div>
+												<div><span>Defective</span><strong data-demo-defective>0</strong></div>
+											</div>
+
+											<div class="demo-line">
+												<div class="demo-conveyor"></div>
+												<div class="demo-pencil stage-1" aria-hidden="true">
+													<span class="pencil-tip"></span>
+													<span class="pencil-core"></span>
+													<span class="pencil-body"></span>
+													<span class="pencil-holder"></span>
+													<span class="pencil-eraser"></span>
+												</div>
+
+												<div class="demo-stations">
+													<article data-station>
+														<span>01</span>
+														<strong>Core Preparation</strong>
+														<small>Diameter · Length · Straightness</small>
+													</article>
+													<article data-station>
+														<span>02</span>
+														<strong>Body Assembly</strong>
+														<small>Glue · Paint · Body</small>
+													</article>
+													<article data-station>
+														<span>03</span>
+														<strong>Pencil Shaping</strong>
+														<small>Tip · Shape · Eraser End</small>
+													</article>
+													<article data-station>
+														<span>04</span>
+														<strong>Eraser & Holder</strong>
+														<small>Crimp · Pull-out · Alignment</small>
+													</article>
+												</div>
+											</div>
+
+											<p class="demo-detail" data-demo-detail>Core diameter, length and straightness are checked.</p>
+										</section>
+
 										<div class="project-grid">
 											<article class="project-card">
 												<h4>Production Process</h4>
@@ -129,6 +185,7 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/production-line-demo.js"></script>
 
 	</body>
 </html>
