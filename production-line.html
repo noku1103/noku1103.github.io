@@ -11,6 +11,7 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<link rel="stylesheet" href="assets/css/dark-theme.css" />
+		<link rel="stylesheet" href="assets/css/production-line.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
@@ -54,9 +55,57 @@
 						<!-- Content -->
 							<div class="wrapper">
 								<div class="inner">
-									<section id="final-project-marker">
+									<section id="final-project-marker" class="production-project">
 										<h3 class="major">Pencil Production Line</h3>
-										<p>More details, images, and materials for the final project can be added here.</p>
+
+										<div class="project-hero">
+											<figure class="project-screenshot">
+												<img src="assets/projects/pencil-production-line/hmi-running.png" alt="Pencil Production Line HMI running the simulated process" />
+											</figure>
+
+											<div class="project-summary">
+												<h4>Advanced Programming Project</h4>
+												<p>This project simulates a four-station pencil manufacturing line with random pencil variants, quality control, machine faults, production counters, and an operator HMI.</p>
+												<ul class="project-links">
+													<li><a class="button small" href="https://github.com/noku1103/PencilProductionLine" target="_blank" rel="noopener">View GitHub Repository</a></li>
+													<li><a class="button small" href="assets/projects/pencil-production-line/Pencil_Production_Line_Report.pdf" target="_blank">View PDF Report</a></li>
+													<li><a class="button small" href="assets/projects/pencil-production-line/Pencil_Production_Line_Report.docx" download>Download Report</a></li>
+													<li><a class="button small" href="assets/projects/pencil-production-line/README.md" target="_blank">Project README</a></li>
+												</ul>
+											</div>
+										</div>
+
+										<div class="project-grid">
+											<article class="project-card">
+												<h4>Production Process</h4>
+												<p>The line moves pencils through graphite core preparation, body assembly, shaping, and eraser and holder installation. Production variants include graphite hardness, body shape and pattern, and eraser style.</p>
+											</article>
+
+											<article class="project-card">
+												<h4>Quality Control</h4>
+												<p>Simulated measurements are checked against tolerances after each station. Defects are rejected with a clear parameter name and reason, including core dimensions, paint coverage, tip shape, and holder alignment.</p>
+											</article>
+
+											<article class="project-card">
+												<h4>Machine State and HMI</h4>
+												<p>The Flask browser interface supports start, stop, reset, fault injection, live counters, defect counts, machine temperature, the active station, and an event log. The backend uses IDLE, RUNNING, STOPPED, and FAULTED states.</p>
+											</article>
+
+											<article class="project-card">
+												<h4>Monitoring</h4>
+												<p>InfluxDB stores machine state and production data, while a provisioned Grafana dashboard is available to visualise temperature, production, defect rates, and common defect causes.</p>
+											</article>
+										</div>
+
+										<ul class="tech-list" aria-label="Technologies used">
+											<li>Python</li>
+											<li>Flask</li>
+											<li>InfluxDB</li>
+											<li>Grafana</li>
+											<li>Docker Compose</li>
+											<li>HTML / CSS / JavaScript</li>
+											<li>Git / GitHub</li>
+										</ul>
 									</section>
 								</div>
 							</div>
