@@ -153,14 +153,39 @@
 										</div>
 
 										<ul class="tech-list" aria-label="Technologies used">
-											<li>Python</li>
-											<li>Flask</li>
-											<li>InfluxDB</li>
-											<li>Grafana</li>
-											<li>Docker Compose</li>
-											<li>HTML / CSS / JavaScript</li>
-											<li>Git / GitHub</li>
-										</ul>
+	<li>Python</li>
+	<li>Flask</li>
+	<li>InfluxDB</li>
+	<li>Grafana</li>
+	<li>Docker Compose</li>
+	<li>HTML / CSS / JavaScript</li>
+	<li>Git / GitHub</li>
+</ul>
+
+<section id="pencil-builder-game" class="pencil-builder" aria-label="Build your own pencil game">
+	<div class="builder-heading">
+		<div>
+			<h4>Build a Pencil</h4>
+			<p>Choose the product options, then send your pencil through the line.</p>
+		</div>
+		<span class="builder-state" data-builder-state>READY</span>
+	</div>
+	<div class="builder-layout">
+		<form class="builder-options">
+			<label><span>Graphite Core</span><select data-core><option>HB</option><option>2B</option><option>3B</option><option>4B</option><option>2H</option><option>3H</option><option>4H</option></select></label>
+			<label><span>Body Pattern</span><select data-pattern><option>yellow plain</option><option>red polka dot</option><option>black zigzag</option><option>purple vertical lines</option><option>blue stars</option></select></label>
+			<label><span>Body Shape</span><select data-shape><option>hexagonal</option><option>round</option><option>triangular</option><option>rectangular</option></select></label>
+			<label><span>Eraser Shape</span><select data-eraser><option>rectangular</option><option>classic pink</option><option>white cylindrical</option><option>yellow sun</option><option>black wedge</option><option>red flower</option></select></label>
+			<button type="button" class="primary" data-build>Start Production</button>
+		</form>
+		<div class="builder-preview">
+			<div class="custom-pencil" data-custom-pencil><span class="custom-tip"></span><span class="custom-core"></span><span class="custom-body"></span><span class="custom-holder"></span><span class="custom-eraser"></span></div>
+			<p class="builder-message" data-builder-message>Select your options and start production.</p>
+			<div class="builder-progress" aria-label="Production progress"><span data-builder-step>1</span><span data-builder-step>2</span><span data-builder-step>3</span><span data-builder-step>4</span></div>
+			<p class="builder-summary" data-builder-summary>HB core · hexagonal · yellow plain · rectangular eraser</p>
+		</div>
+	</div>
+</section>
 									</section>
 								</div>
 							</div>
@@ -186,6 +211,7 @@
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
 			<script src="assets/js/production-line-demo.js"></script>
+			<script src="assets/js/pencil-builder.js"></script>
 
 	</body>
 </html>
