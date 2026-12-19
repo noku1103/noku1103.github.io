@@ -30,14 +30,15 @@
 		'red flower': 'eraser-red'
 	};
 
-	function updatePreview() {
+	function updatePreview(stage = 1) {
 		const core = coreInput.value;
 		const pattern = patternInput.value;
 		const shape = shapeInput.value;
 		const eraser = eraserInput.value;
 
-		pencil.className = 'custom-pencil ' + patternClasses[pattern] + ' shape-' + shape + ' ' + eraserClasses[eraser];
+		pencil.className = 'custom-pencil ' + patternClasses[pattern] + ' shape-' + shape + ' ' + eraserClasses[eraser] + ' stage-' + stage;
 		pencil.dataset.core = core;
+		pencil.style.left = ['8%', '36%', '64%', '88%'][stage - 1];
 		summary.textContent = core + ' core · ' + shape + ' · ' + pattern + ' · ' + eraser + ' eraser';
 	}
 
@@ -73,6 +74,8 @@
 		for (let index = 0; index < steps.length; index += 1) {
 			steps[index].className = 'is-active';
 			message.textContent = stageMessages[index];
+			updatePreview(index + 1);
+			pencil.classList.add('is-producing');
 			await wait(750);
 			steps[index].className = 'is-complete';
 		}
